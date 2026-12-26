@@ -1,0 +1,1 @@
+Keep the public directory in Git for static files copied as-is during the Angular build.
