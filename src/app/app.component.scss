@@ -1,0 +1,17 @@
+:host { display:block; background:#05070d; color:#f5f7fb; min-height:100vh; font-family:Arial, sans-serif; }
+.portfolio-shell { max-width:1200px; margin:auto; padding:0 6vw; }
+nav { display:flex; justify-content:space-between; align-items:center; padding:26px 0; border-bottom:1px solid #1c2636; }
+nav a { color:#f5f7fb; text-decoration:none; margin-left:20px; }
+.brand { font-weight:900; letter-spacing:.12em; margin:0; }
+.brand span,.eyebrow { color:#299cff; }
+.hero { min-height:72vh; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
+.eyebrow { letter-spacing:.18em; font-size:.75rem; font-weight:700; }
+h1 { font-size:clamp(3.6rem,10vw,8rem); line-height:.92; margin:18px 0; letter-spacing:-.06em; }
+h1 span { color:#299cff; }
+.intro { max-width:560px; color:#aab4c4; font-size:1.2rem; line-height:1.7; }
+.cta { color:#fff; border:1px solid #299cff; padding:14px 20px; text-decoration:none; margin-top:24px; }
+section:not(.hero) { padding:80px 0; border-top:1px solid #1c2636; }
+h2 { font-size:clamp(2rem,5vw,4rem); margin:14px 0; }
+section p:not(.eyebrow) { color:#aab4c4; line-height:1.7; }
+footer { padding:30px 0; color:#8792a4; border-top:1px solid #1c2636; }
+@media(max-width:600px){nav div a{margin-left:10px;font-size:.85rem}.hero{min-height:65vh}}
